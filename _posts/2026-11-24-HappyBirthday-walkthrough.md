@@ -1,7 +1,13 @@
-
+---
+layout: post
+title: "[MAZE-SEC]HappyBirthday靶机通关"
+date: 2026-11-24
+categories: [MAZE-SEC]
+excerpt: "MAZE-SEC社区靶机HappyBirthday靶机通关。"
+---
 
 ```
-靶机：Xposed
+靶机：HappyBirthday
 作者：群主(群:321948805)
 靶机ID：834
 ```
