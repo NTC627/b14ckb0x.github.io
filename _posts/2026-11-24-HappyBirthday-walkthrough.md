@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "[MAZE-SEC]HappyBirthday靶机通关"
+title: "[MAZE-SEC]HappyBirthday靶机通关记录"
 date: 2026-11-24
 categories: [MAZE-SEC]
-excerpt: "MAZE-SEC社区靶机HappyBirthday靶机通关。"
+excerpt: "MAZE-SEC社区靶机HappyBirthday靶机通关记录。"
 ---
 
 ```
@@ -150,7 +150,7 @@ User zmrz may run the following commands on HappyBirthday:
     (root) /home/zmrz/TuringTest
 ```
 
-替换掉TuringTest为我们自己写的脚本，然后拿到执行sudo命令拿到root。
+替换掉TuringTest为我们自己写的脚本，然后执行sudo命令拿到root。
 
 ```bash
 zmrz@HappyBirthday:~$ sudo /home/zmrz/TuringTest
